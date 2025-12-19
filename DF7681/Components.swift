@@ -6,7 +6,13 @@
 import SwiftUI
 
 // MARK: - Color Extensions
-// Colors are auto-generated from Assets.xcassets - access via Color.deepNavy, etc.
+extension Color {
+    static let deepNavy = Color("DeepNavy")
+    static let electricCyan = Color("ElectricCyan")
+    static let softGold = Color("SoftGold")
+    static let lightNavy = Color("LightNavy")
+    static let softGray = Color("SoftGray")
+}
 
 // MARK: - Background Gradient
 struct AppBackground: View {
